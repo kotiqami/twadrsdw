@@ -1,0 +1,55 @@
+ul li{
+    float: left;
+    list-style-type: none;
+    margin: 15px;
+    color: gray;
+}
+
+.bank{
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center; 
+    background-color: white;
+    position: absolute;
+    z-index: 5;
+    width: 100%;
+}
+
+.topbutton{
+    width: 150px;
+    height: 40px;
+    border: none;
+    border-radius: 25px;
+    background-image: linear-gradient(to bottom left, hsl(136, 64%, 51%), hsl(192, 69%, 51%));
+    color: white;
+}
+
+.top{
+    position: relative;
+    display: flex; 
+}
+
+.background{
+    position: absolute;
+    left: 700px;
+    z-index: 1;
+}
+
+.phones{
+    position: absolute;
+    left: 950px;
+    top: 0;
+    z-index: 3;
+}
+
+.yeah{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 700px;
+    gap: 200px;
+}
+
+.bottom{
+    position: relative; top: 800px;
+}
